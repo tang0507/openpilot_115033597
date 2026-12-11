@@ -1,0 +1,46 @@
+# Private credentials and environment
+.env
+.env.*
+!.env.example
+*.ppk
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+course_run2_*
+.ssh/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Teacher materials and local-only programs
+teacher_original/
+run2_local/
+aJLL/
+tools.teacher*/
+InstallOP*
+CB10.py
+uiview*.py
+YoloPC.py
+agent.py
+
+# Original data, models, archives and build products
+dataB6/
+dataC/
+full_data/
+smoke_data/
+saved_model/
+*.onnx
+*.keras
+*.h5
+*.hdf5
+*.hevc
+*.zip
+*.7z
+*.tar*
+*.pdf
+*.docx
+*.o
+*.so
+*.a

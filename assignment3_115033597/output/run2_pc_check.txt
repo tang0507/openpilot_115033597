@@ -1,0 +1,9 @@
+ssh: OK
+scp: OK
+ssh-keygen: OK
+Dedicated course key: OK (mode 600)
+Local teacher uiview backup: OK (syntax only; device compatibility NOT tested)
+Hardware SSH login: NOT TESTED (device not borrowed yet)
+Device software version: NOT CHECKED
+Run2 UI and green path: NOT RUN
+PC preparation: PASS

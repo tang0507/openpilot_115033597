@@ -1,0 +1,8 @@
+# Step 5-6 legacy TensorFlow/Keras environment (Python 3.8).
+tensorflow-cpu==2.13.1
+h5py==3.11.0
+numpy==1.24.3
+opencv-python-headless==4.10.0.84
+matplotlib==3.7.5
+pyzmq==25.1.2
+six==1.16.0

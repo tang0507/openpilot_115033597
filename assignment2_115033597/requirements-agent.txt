@@ -1,0 +1,6 @@
+# AI Agent environment. Versions are pinned after local verification.
+agno==3.2.1
+google-genai==2.33.0
+ddgs==9.16.1
+yfinance==1.8.0
+python-dotenv==1.2.4

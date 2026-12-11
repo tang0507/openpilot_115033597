@@ -1,0 +1,14 @@
+Python: 3.8.10
+Executable: /home/tang-ron-hui/openpilot/assignment3_115033597/.venv-run1/bin/python
+numpy: OK (1.24.4)
+onnx: OK (1.16.2)
+onnxruntime: OK (1.19.2)
+cv2: OK (4.10.0)
+matplotlib: OK (3.7.5)
+pygame: OK (2.6.1)
+YoloPC.py: 12554 bytes; SHA256=3f91093d4f2344483200a912ed18d6352f3a105cc6d9c0aad8d28963de3adec6
+preview.png: 407663 bytes; SHA256=c0279a58feda9bae1a1657d49ef03208062f8e2e693040d7eaedc6fa7593c11f
+yolov5n_flat.onnx: 7784196 bytes; SHA256=bf667e5041e89ffaf1faa17c1ecbcf2d87729a514486a46c1996682342386031
+Image H,W,C: (874, 1164, 3)
+Available providers: ['AzureExecutionProvider', 'CPUExecutionProvider']
+ONNX checker: PASS

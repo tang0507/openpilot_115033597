@@ -1,0 +1,15 @@
+Yolo exists: yolov5n_flat.onnx
+#--- len(self.classes) = 80
+shape: (10, 6)
+index class score pt1 pt2
+ 1 car      0.846264 [534, 183] [640, 224]
+ 2 car      0.740089 [376, 173] [401, 196]
+ 3 car      0.716067 [472, 180] [500, 197]
+ 4 car      0.695034 [511, 181] [556, 206]
+ 5 car      0.668790 [170, 175] [201, 187]
+ 6 car      0.656441 [207, 170] [244, 185]
+ 7 car      0.631904 [449, 181] [473, 194]
+ 8 car      0.519399 [128, 174] [156, 186]
+ 9 car      0.441821 [0, 173] [27, 187]
+10 car      0.360469 [413, 174] [438, 192]
+Saved results to /home/tang-ron-hui/openpilot/assignment3_115033597/output
